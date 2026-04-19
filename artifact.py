@@ -36,6 +36,17 @@ class Sculpture(Artifact):
         return self.calculate_age() > limit
 
 
+class Building(Artifact):
+    def __init__(self, name, date, city, architect, category):
+        super().__init__(name, date)
+        self.city = city
+        self.architect = architect
+        self.category = category
+        
+    def is_temple(self):
+        return self.category == temple
+        
+        
 def give_name_artifact():
     return f"artifact name: {__name__}"
 
