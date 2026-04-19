@@ -31,6 +31,9 @@ class Sculpture(Artifact):
         super().__init__(name, date)
         self.material = material
         self.size = size
+    
+    def __str__(self):
+        return f"{self.name} ({self.date}) - made of {self.material}, size {self.size}"
 
     def is_old(self, limit=100):
         return self.calculate_age() > limit
