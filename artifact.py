@@ -45,6 +45,9 @@ class Building(Artifact):
         self.city = city
         self.architect = architect
         self.category = category
+    
+    def __str__(self):
+        return f"{self.name} ({self.date}), {self.category} - designed by {self.architect}, stands in {self.city}"
         
     def is_temple(self):
         return self.category == temple
