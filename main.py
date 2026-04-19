@@ -21,3 +21,9 @@ if __name__ == "__main__":
     print(give_name_artifact())
     print(give_name_main())
     print(__name__)
+
+from renaissance import renaissance_painting, renaissance_sculpture, renaissance_building
+
+print(renaissance_painting)
+print(renaissance_sculpture)
+print(renaissance_building)
